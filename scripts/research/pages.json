@@ -1,0 +1,861 @@
+{
+ "cities": [
+  "alpine",
+  "alta",
+  "american-fork",
+  "bluffdale",
+  "brighton",
+  "cedar-fort",
+  "cedar-hills",
+  "copperton",
+  "cottonwood-heights",
+  "draper",
+  "eagle-mountain",
+  "emigration-canyon",
+  "herriman",
+  "highland",
+  "holladay",
+  "kearns",
+  "lehi",
+  "lindon",
+  "magna",
+  "midvale",
+  "millcreek",
+  "murray",
+  "orem",
+  "payson",
+  "pleasant-grove",
+  "provo",
+  "riverton",
+  "salt-lake-city",
+  "sandy",
+  "saratoga-springs",
+  "south-jordan",
+  "south-salt-lake",
+  "spanish-fork",
+  "springville",
+  "taylorsville",
+  "vineyard",
+  "west-jordan",
+  "west-valley-city",
+  "woodland-hills"
+ ],
+ "pages": [
+  {
+   "site": "sullys",
+   "topic": "home",
+   "label": "Homepage",
+   "url": "https://sullysheatingandair.com/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "sullys",
+   "topic": "about",
+   "label": "About",
+   "url": "https://sullysheatingandair.com/about/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "sullys",
+   "topic": "contact",
+   "label": "Contact",
+   "url": "https://sullysheatingandair.com/contact/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "sullys",
+   "topic": "services",
+   "label": "Services hub",
+   "url": "https://sullysheatingandair.com/services/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "sullys",
+   "topic": "ac_repair",
+   "label": "AC Repair",
+   "url": "https://sullysheatingandair.com/services/ac-repair/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "sullys",
+   "topic": "furnace_repair",
+   "label": "Furnace Repair",
+   "url": "https://sullysheatingandair.com/services/furnace-repair/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "sullys",
+   "topic": "install",
+   "label": "HVAC Installation",
+   "url": "https://sullysheatingandair.com/services/hvac-installation/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "sullys",
+   "topic": "maintenance",
+   "label": "HVAC Maintenance",
+   "url": "https://sullysheatingandair.com/services/hvac-maintenance/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "sullys",
+   "topic": "emergency",
+   "label": "Emergency HVAC Repair",
+   "url": "https://sullysheatingandair.com/services/emergency-hvac-repair/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "sullys",
+   "topic": "diagnostics",
+   "label": "HVAC Diagnostics",
+   "url": "https://sullysheatingandair.com/services/hvac-diagnostics/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "sullys",
+   "topic": "thermostat",
+   "label": "Thermostat Repair",
+   "url": "https://sullysheatingandair.com/services/thermostat-repair/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "sullys",
+   "topic": "city",
+   "label": "Eagle Mountain (city hub)",
+   "url": "https://sullysheatingandair.com/eagle-mountain/",
+   "city": "eagle-mountain",
+   "core": false
+  },
+  {
+   "site": "sullys",
+   "topic": "city",
+   "label": "Lehi (city hub)",
+   "url": "https://sullysheatingandair.com/lehi/",
+   "city": "lehi",
+   "core": false
+  },
+  {
+   "site": "sullys",
+   "topic": "city",
+   "label": "Provo (city hub)",
+   "url": "https://sullysheatingandair.com/provo/",
+   "city": "provo",
+   "core": false
+  },
+  {
+   "site": "sullys",
+   "topic": "city",
+   "label": "Sandy (city hub)",
+   "url": "https://sullysheatingandair.com/sandy/",
+   "city": "sandy",
+   "core": false
+  },
+  {
+   "site": "sullys",
+   "topic": "city",
+   "label": "Salt Lake City (city hub)",
+   "url": "https://sullysheatingandair.com/salt-lake-city/",
+   "city": "salt-lake-city",
+   "core": false
+  },
+  {
+   "site": "sullys",
+   "topic": "tools",
+   "label": "Troubleshooter tool",
+   "url": "https://sullysheatingandair.com/tools/troubleshooter/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "western",
+   "topic": "home",
+   "label": "Homepage",
+   "url": "https://westernheatingair.com/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "western",
+   "topic": "about",
+   "label": "About",
+   "url": "https://westernheatingair.com/about-us/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "western",
+   "topic": "ac_repair",
+   "label": "AC Repair",
+   "url": "https://westernheatingair.com/air-conditioning/repair/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "western",
+   "topic": "ac_install",
+   "label": "AC Installation",
+   "url": "https://westernheatingair.com/air-conditioning/installation/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "western",
+   "topic": "maintenance",
+   "label": "AC Maintenance",
+   "url": "https://westernheatingair.com/air-conditioning/ac-maintenance/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "western",
+   "topic": "furnace_repair",
+   "label": "Heating Repair",
+   "url": "https://westernheatingair.com/heating/repair/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "western",
+   "topic": "furnace_repair",
+   "label": "Furnaces",
+   "url": "https://westernheatingair.com/heating/furnaces/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "western",
+   "topic": "install",
+   "label": "Heating Installation",
+   "url": "https://westernheatingair.com/heating/installation/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "western",
+   "topic": "maintenance",
+   "label": "Heating Maintenance",
+   "url": "https://westernheatingair.com/heating/maintenance/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "western",
+   "topic": "heat_pump",
+   "label": "Heat Pumps",
+   "url": "https://westernheatingair.com/heating/heat-pumps/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "western",
+   "topic": "air_quality",
+   "label": "Indoor Air Quality",
+   "url": "https://westernheatingair.com/air-quality/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "western",
+   "topic": "air_quality",
+   "label": "Duct Cleaning",
+   "url": "https://westernheatingair.com/air-duct/duct-cleaning/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "western",
+   "topic": "blog",
+   "label": "Blog hub",
+   "url": "https://westernheatingair.com/blog/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "western",
+   "topic": "city",
+   "label": "Lehi (city hub)",
+   "url": "https://westernheatingair.com/service-area/lehi-ut/",
+   "city": "lehi",
+   "core": false
+  },
+  {
+   "site": "western",
+   "topic": "local_service",
+   "label": "Lehi AC Repair",
+   "url": "https://westernheatingair.com/service-area/lehi-ut/ac-repair/",
+   "city": "lehi",
+   "core": true
+  },
+  {
+   "site": "western",
+   "topic": "city",
+   "label": "Eagle Mountain (city hub)",
+   "url": "https://westernheatingair.com/service-area/eagle-mountain-ut/",
+   "city": "eagle-mountain",
+   "core": false
+  },
+  {
+   "site": "western",
+   "topic": "local_service",
+   "label": "Sandy AC Repair",
+   "url": "https://westernheatingair.com/service-area/sandy-ut/ac-repair/",
+   "city": "sandy",
+   "core": false
+  },
+  {
+   "site": "western",
+   "topic": "local_service",
+   "label": "Orem AC Repair",
+   "url": "https://westernheatingair.com/service-area/orem-ut/ac-repair/",
+   "city": "orem",
+   "core": false
+  },
+  {
+   "site": "western",
+   "topic": "city",
+   "label": "Salt Lake City (city hub)",
+   "url": "https://westernheatingair.com/service-area/salt-lake-city-ut/",
+   "city": "salt-lake-city",
+   "core": false
+  },
+  {
+   "site": "paradise",
+   "topic": "home",
+   "label": "Homepage",
+   "url": "https://getparadisehvac.com/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "paradise",
+   "topic": "about",
+   "label": "About",
+   "url": "https://getparadisehvac.com/about/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "paradise",
+   "topic": "ac_repair",
+   "label": "AC Repair",
+   "url": "https://getparadisehvac.com/ac-repair/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "paradise",
+   "topic": "ac_install",
+   "label": "AC Installation",
+   "url": "https://getparadisehvac.com/ac-installation/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "paradise",
+   "topic": "maintenance",
+   "label": "AC Maintenance",
+   "url": "https://getparadisehvac.com/ac-maintenance/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "paradise",
+   "topic": "furnace_repair",
+   "label": "Furnace Repair",
+   "url": "https://getparadisehvac.com/furnace-repair/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "paradise",
+   "topic": "install",
+   "label": "Furnace Installation",
+   "url": "https://getparadisehvac.com/furnace-installation/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "paradise",
+   "topic": "maintenance",
+   "label": "Furnace Maintenance",
+   "url": "https://getparadisehvac.com/furnace-maintenance/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "paradise",
+   "topic": "emergency",
+   "label": "Emergency furnace guide",
+   "url": "https://getparadisehvac.com/quick-guide-to-emergency-furnace-repair/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "paradise",
+   "topic": "blog",
+   "label": "Blog hub",
+   "url": "https://getparadisehvac.com/blog/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "paradise",
+   "topic": "city",
+   "label": "Service Areas",
+   "url": "https://getparadisehvac.com/service-areas/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "paradise",
+   "topic": "local_service",
+   "label": "Lehi AC Repair",
+   "url": "https://getparadisehvac.com/ac-repair-in-lehi-ut/",
+   "city": "lehi",
+   "core": true
+  },
+  {
+   "site": "paradise",
+   "topic": "local_service",
+   "label": "Lehi Furnace Repair",
+   "url": "https://getparadisehvac.com/furnace-repair-in-lehi-ut/",
+   "city": "lehi",
+   "core": false
+  },
+  {
+   "site": "paradise",
+   "topic": "local_service",
+   "label": "Sandy AC Repair",
+   "url": "https://getparadisehvac.com/ac-repair-in-sandy-ut/",
+   "city": "sandy",
+   "core": false
+  },
+  {
+   "site": "paradise",
+   "topic": "local_service",
+   "label": "Salt Lake City AC Repair",
+   "url": "https://getparadisehvac.com/ac-repair-in-salt-lake-city-ut/",
+   "city": "salt-lake-city",
+   "core": false
+  },
+  {
+   "site": "paradise",
+   "topic": "faq",
+   "label": "FAQ",
+   "url": "https://getparadisehvac.com/faq/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "atyourservice",
+   "topic": "home",
+   "label": "Homepage",
+   "url": "https://atyourservicepros.us/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "atyourservice",
+   "topic": "about",
+   "label": "About",
+   "url": "https://atyourservicepros.us/about",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "atyourservice",
+   "topic": "ac_repair",
+   "label": "AC Repair",
+   "url": "https://atyourservicepros.us/services/hvac/ac-repair",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "atyourservice",
+   "topic": "furnace_repair",
+   "label": "Furnace Repair",
+   "url": "https://atyourservicepros.us/services/hvac/furnace-repair",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "atyourservice",
+   "topic": "ac_install",
+   "label": "AC Replacement",
+   "url": "https://atyourservicepros.us/ac-replacement",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "atyourservice",
+   "topic": "install",
+   "label": "Furnace Replacement",
+   "url": "https://atyourservicepros.us/furnace-replacement",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "atyourservice",
+   "topic": "maintenance",
+   "label": "Maintenance Plans",
+   "url": "https://atyourservicepros.us/maintenance-plans",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "atyourservice",
+   "topic": "emergency",
+   "label": "Emergency HVAC",
+   "url": "https://atyourservicepros.us/services/hvac/emergency-hvac",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "atyourservice",
+   "topic": "heat_pump",
+   "label": "Heat Pumps",
+   "url": "https://atyourservicepros.us/services/hvac/heat-pumps",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "atyourservice",
+   "topic": "air_quality",
+   "label": "Indoor Air Quality",
+   "url": "https://atyourservicepros.us/services/hvac/indoor-air-quality",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "atyourservice",
+   "topic": "blog",
+   "label": "Blog hub",
+   "url": "https://atyourservicepros.us/blog",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "atyourservice",
+   "topic": "city",
+   "label": "Lehi (city hub)",
+   "url": "https://atyourservicepros.us/locations/lehi",
+   "city": "lehi",
+   "core": true
+  },
+  {
+   "site": "atyourservice",
+   "topic": "local_service",
+   "label": "Lehi AC Repair",
+   "url": "https://atyourservicepros.us/locations/lehi/ac-repair",
+   "city": "lehi",
+   "core": false
+  },
+  {
+   "site": "atyourservice",
+   "topic": "local_service",
+   "label": "Eagle Mountain AC Repair",
+   "url": "https://atyourservicepros.us/locations/eagle-mountain/ac-repair",
+   "city": "eagle-mountain",
+   "core": false
+  },
+  {
+   "site": "atyourservice",
+   "topic": "city",
+   "label": "Eagle Mountain (city hub)",
+   "url": "https://atyourservicepros.us/locations/eagle-mountain",
+   "city": "eagle-mountain",
+   "core": false
+  },
+  {
+   "site": "atyourservice",
+   "topic": "cost",
+   "label": "AC Replacement Cost (Utah)",
+   "url": "https://atyourservicepros.us/cost/ac-replacement",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "atyourservice",
+   "topic": "blog",
+   "label": "AC Replacement Cost Utah 2026",
+   "url": "https://atyourservicepros.us/blog/ac-replacement-cost-utah-2026",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "onehour",
+   "topic": "home",
+   "label": "Homepage (national)",
+   "url": "https://www.onehourheatandair.com/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "onehour",
+   "topic": "city",
+   "label": "Provo (local landing)",
+   "url": "https://www.onehourheatandair.com/provo/",
+   "city": "provo",
+   "core": true
+  },
+  {
+   "site": "onehour",
+   "topic": "city",
+   "label": "Lehi (local landing)",
+   "url": "https://www.onehourheatandair.com/lehi/",
+   "city": "lehi",
+   "core": false
+  },
+  {
+   "site": "onehour",
+   "topic": "ac_repair",
+   "label": "AC Repair (national)",
+   "url": "https://www.onehourheatandair.com/services/air-conditioning/ac-repair/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "onehour",
+   "topic": "ac_install",
+   "label": "AC Installation (national)",
+   "url": "https://www.onehourheatandair.com/services/air-conditioning/ac-installation-replacement/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "onehour",
+   "topic": "maintenance",
+   "label": "AC Maintenance (national)",
+   "url": "https://www.onehourheatandair.com/services/air-conditioning/ac-maintenance/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "onehour",
+   "topic": "furnace_repair",
+   "label": "Heater Repair (national)",
+   "url": "https://www.onehourheatandair.com/services/heating/heater-repair/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "onehour",
+   "topic": "install",
+   "label": "Heater Installation (national)",
+   "url": "https://www.onehourheatandair.com/services/heating/heater-installation/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "onehour",
+   "topic": "maintenance",
+   "label": "Heater Maintenance (national)",
+   "url": "https://www.onehourheatandair.com/services/heating/heater-maintenance/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "onehour",
+   "topic": "emergency",
+   "label": "Emergency HVAC (national)",
+   "url": "https://www.onehourheatandair.com/services/emergency-hvac-services/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "onehour",
+   "topic": "heat_pump",
+   "label": "Heat Pumps (national)",
+   "url": "https://www.onehourheatandair.com/services/heating/heat-pumps/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "onehour",
+   "topic": "air_quality",
+   "label": "Indoor Air Quality (national)",
+   "url": "https://www.onehourheatandair.com/services/indoor-air-quality/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "onehour",
+   "topic": "local_service",
+   "label": "Lehi UT service-area page",
+   "url": "https://www.onehourheatandair.com/areas-we-service/lehi-ut/",
+   "city": "lehi",
+   "core": true
+  },
+  {
+   "site": "onehour",
+   "topic": "local_service",
+   "label": "Saratoga Springs UT service-area page",
+   "url": "https://www.onehourheatandair.com/areas-we-service/saratoga-springs-ut/",
+   "city": "saratoga-springs",
+   "core": false
+  },
+  {
+   "site": "onehour",
+   "topic": "local_service",
+   "label": "Draper UT service-area page",
+   "url": "https://www.onehourheatandair.com/areas-we-service/draper-ut/",
+   "city": "draper",
+   "core": false
+  },
+  {
+   "site": "anyhour",
+   "topic": "home",
+   "label": "Homepage",
+   "url": "https://anyhourservices.com/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "anyhour",
+   "topic": "about",
+   "label": "About",
+   "url": "https://anyhourservices.com/about-us/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "anyhour",
+   "topic": "ac_repair",
+   "label": "AC Repair",
+   "url": "https://anyhourservices.com/hvac-services/air-conditioning-repair/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "anyhour",
+   "topic": "ac_install",
+   "label": "AC Installation",
+   "url": "https://anyhourservices.com/hvac-services/air-conditioning-installation/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "anyhour",
+   "topic": "maintenance",
+   "label": "AC Maintenance",
+   "url": "https://anyhourservices.com/hvac-services/air-conditioning-maintenance/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "anyhour",
+   "topic": "furnace_repair",
+   "label": "Furnace Repair",
+   "url": "https://anyhourservices.com/hvac-services/furnace-repair/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "anyhour",
+   "topic": "install",
+   "label": "Furnace Installation",
+   "url": "https://anyhourservices.com/hvac-services/furnace-installation/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "anyhour",
+   "topic": "maintenance",
+   "label": "Furnace Maintenance",
+   "url": "https://anyhourservices.com/hvac-services/furnace-maintenance/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "anyhour",
+   "topic": "furnace_repair",
+   "label": "Heating Repair",
+   "url": "https://anyhourservices.com/hvac-services/heating-repair/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "anyhour",
+   "topic": "emergency",
+   "label": "Emergency Services",
+   "url": "https://anyhourservices.com/emergency-services/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "anyhour",
+   "topic": "heat_pump",
+   "label": "Heat Pump Repair",
+   "url": "https://anyhourservices.com/hvac-services/heat-pump-repair/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "anyhour",
+   "topic": "heat_pump",
+   "label": "Heat Pump Installation",
+   "url": "https://anyhourservices.com/hvac-services/heat-pump-installation/",
+   "city": null,
+   "core": false
+  },
+  {
+   "site": "anyhour",
+   "topic": "air_quality",
+   "label": "Indoor Air Quality Assessment",
+   "url": "https://anyhourservices.com/hvac-services/indoor-air-quality-assessment/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "anyhour",
+   "topic": "blog",
+   "label": "Blog hub",
+   "url": "https://anyhourservices.com/blog/",
+   "city": null,
+   "core": true
+  },
+  {
+   "site": "anyhour",
+   "topic": "city",
+   "label": "Eagle Mountain (city hub)",
+   "url": "https://anyhourservices.com/service-area/eagle-mountain/",
+   "city": "eagle-mountain",
+   "core": true
+  },
+  {
+   "site": "anyhour",
+   "topic": "city",
+   "label": "Lehi (city hub)",
+   "url": "https://anyhourservices.com/utah/service-area/lehi-ut/",
+   "city": "lehi",
+   "core": false
+  },
+  {
+   "site": "anyhour",
+   "topic": "city",
+   "label": "Orem (city hub)",
+   "url": "https://anyhourservices.com/service-area/orem-ut/",
+   "city": "orem",
+   "core": false
+  },
+  {
+   "site": "anyhour",
+   "topic": "city",
+   "label": "Sandy (city hub)",
+   "url": "https://anyhourservices.com/utah/service-area/sandy-ut/",
+   "city": "sandy",
+   "core": false
+  }
+ ]
+}

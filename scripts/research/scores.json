@@ -1,0 +1,296 @@
+{
+ "sullys": {
+  "content": 27.9,
+  "benchAvgWords": 418,
+  "benchWords": [
+   581,
+   545,
+   435,
+   435,
+   515,
+   0
+  ],
+  "breadth": 50.0,
+  "breadthCount": 5.0,
+  "tech": 85.0,
+  "techMetrics": {
+   "canonical": 100,
+   "singleH1": 100,
+   "titleOk": 47,
+   "metaOk": 76,
+   "jsonld": 100,
+   "localBiz": 100,
+   "serviceSchema": 100,
+   "faq": 59,
+   "breadcrumb": 100,
+   "viewportLang": 100,
+   "sitemap": 100
+  },
+  "local": {
+   "covered": 39,
+   "totalLocal": 39,
+   "perCity": 1.0,
+   "cityCov": 100.0,
+   "depth": 16.7,
+   "score": 58.3
+  },
+  "speed": {
+   "lcp": 1089,
+   "fcp": 993,
+   "tbt": 0,
+   "kb": 33,
+   "req": 7,
+   "lcpS": 100,
+   "tbtS": 100,
+   "kbS": 100,
+   "score": 100.0,
+   "n": 3
+  },
+  "score": 57.0
+ },
+ "anyhour": {
+  "content": 52.4,
+  "benchAvgWords": 786,
+  "benchWords": [
+   787,
+   879,
+   698,
+   820,
+   765,
+   767
+  ],
+  "breadth": 100.0,
+  "breadthCount": 10,
+  "tech": 52.7,
+  "techMetrics": {
+   "canonical": 100,
+   "singleH1": 33,
+   "titleOk": 56,
+   "metaOk": 89,
+   "jsonld": 100,
+   "localBiz": 0,
+   "serviceSchema": 0,
+   "faq": 0,
+   "breadcrumb": 94,
+   "viewportLang": 100,
+   "sitemap": 100
+  },
+  "local": {
+   "covered": 19,
+   "totalLocal": 23,
+   "perCity": 1.2,
+   "cityCov": 48.7,
+   "depth": 20.2,
+   "score": 34.4
+  },
+  "speed": {
+   "lcp": 7055,
+   "fcp": 3349,
+   "tbt": 3798,
+   "kb": 2549,
+   "req": 128,
+   "lcpS": 0,
+   "tbtS": 0,
+   "kbS": 0,
+   "score": 0.0,
+   "n": 3
+  },
+  "score": 53.1
+ },
+ "atyourservice": {
+  "content": 62.0,
+  "benchAvgWords": 930,
+  "benchWords": [
+   771,
+   933,
+   765,
+   604,
+   1300,
+   1208
+  ],
+  "breadth": 100.0,
+  "breadthCount": 10,
+  "tech": 86.6,
+  "techMetrics": {
+   "canonical": 100,
+   "singleH1": 100,
+   "titleOk": 65,
+   "metaOk": 35,
+   "jsonld": 100,
+   "localBiz": 100,
+   "serviceSchema": 100,
+   "faq": 100,
+   "breadcrumb": 71,
+   "viewportLang": 100,
+   "sitemap": 100
+  },
+  "local": {
+   "covered": 39,
+   "totalLocal": 1484,
+   "perCity": 38.1,
+   "cityCov": 100.0,
+   "depth": 100,
+   "score": 100.0
+  },
+  "speed": {
+   "lcp": 2236,
+   "fcp": 1999,
+   "tbt": 2531,
+   "kb": 1565,
+   "req": 88,
+   "lcpS": 85.3,
+   "tbtS": 28.5,
+   "kbS": 39.8,
+   "score": 54.0,
+   "n": 3
+  },
+  "score": 81.3
+ },
+ "western": {
+  "content": 100,
+  "benchAvgWords": 1501,
+  "benchWords": [
+   1493,
+   773,
+   3363,
+   1336,
+   1191,
+   849
+  ],
+  "breadth": 90.0,
+  "breadthCount": 9,
+  "tech": 87.2,
+  "techMetrics": {
+   "canonical": 100,
+   "singleH1": 100,
+   "titleOk": 84,
+   "metaOk": 100,
+   "jsonld": 100,
+   "localBiz": 89,
+   "serviceSchema": 80,
+   "faq": 90,
+   "breadcrumb": 16,
+   "viewportLang": 100,
+   "sitemap": 100
+  },
+  "local": {
+   "covered": 31,
+   "totalLocal": 89,
+   "perCity": 2.9,
+   "cityCov": 79.5,
+   "depth": 47.8,
+   "score": 63.7
+  },
+  "speed": {
+   "lcp": 1777,
+   "fcp": 1652,
+   "tbt": 1294,
+   "kb": 1178,
+   "req": 64,
+   "lcpS": 94.5,
+   "tbtS": 64.9,
+   "kbS": 56.3,
+   "score": 74.6,
+   "n": 3
+  },
+  "score": 85.6
+ },
+ "paradise": {
+  "content": 40.8,
+  "benchAvgWords": 612,
+  "benchWords": [
+   802,
+   703,
+   704,
+   711,
+   749,
+   0
+  ],
+  "breadth": 70.0,
+  "breadthCount": 7,
+  "tech": 88.6,
+  "techMetrics": {
+   "canonical": 100,
+   "singleH1": 100,
+   "titleOk": 88,
+   "metaOk": 100,
+   "jsonld": 100,
+   "localBiz": 100,
+   "serviceSchema": 0,
+   "faq": 98,
+   "breadcrumb": 81,
+   "viewportLang": 100,
+   "sitemap": 100
+  },
+  "local": {
+   "covered": 19,
+   "totalLocal": 29,
+   "perCity": 1.5,
+   "cityCov": 48.7,
+   "depth": 25.4,
+   "score": 37.1
+  },
+  "speed": {
+   "lcp": 3361,
+   "fcp": 1388,
+   "tbt": 692,
+   "kb": 1126,
+   "req": 35,
+   "lcpS": 62.8,
+   "tbtS": 82.6,
+   "kbS": 58.5,
+   "score": 68.6,
+   "n": 3
+  },
+  "score": 58.2
+ },
+ "onehour": {
+  "content": 100,
+  "benchAvgWords": 2085,
+  "benchWords": [
+   1672,
+   1241,
+   2952,
+   2418,
+   1932,
+   2295
+  ],
+  "breadth": 100.0,
+  "breadthCount": 10,
+  "tech": 70.1,
+  "techMetrics": {
+   "canonical": 100,
+   "singleH1": 80,
+   "titleOk": 80,
+   "metaOk": 87,
+   "jsonld": 100,
+   "localBiz": 13,
+   "serviceSchema": 0,
+   "faq": 100,
+   "breadcrumb": 13,
+   "viewportLang": 100,
+   "sitemap": 100
+  },
+  "local": {
+   "covered": 6,
+   "totalLocal": 19,
+   "perCity": 3.2,
+   "cityCov": 15.4,
+   "depth": 52.8,
+   "score": 34.1
+  },
+  "speed": {
+   "lcp": 3721,
+   "fcp": 2575,
+   "tbt": 3320,
+   "kb": 2276,
+   "req": 115,
+   "lcpS": 55.6,
+   "tbtS": 5.3,
+   "kbS": 9.5,
+   "score": 26.5,
+   "n": 3
+  },
+  "score": 73.5
+ }
+}
