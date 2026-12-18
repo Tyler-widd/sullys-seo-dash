@@ -1,6 +1,31 @@
 export type SiteId = 'sullys' | 'anyhour' | 'atyourservice' | 'western' | 'paradise' | 'onehour';
-export type PillarKey = 'content' | 'breadth' | 'local' | 'tech' | 'speed';
+export type PillarKey = 'tech' | 'content' | 'local' | 'trust' | 'speed';
 export type Priority = 'P0' | 'P1' | 'P2';
+export type OppKind = 'fix' | 'page' | 'guide' | 'upgrade';
+
+export interface TrustDetail {
+  reviews: number;
+  credentials: number;
+  licensed: number;
+  pricing: number;
+  warranty: number;
+  financing: number;
+  awards: number;
+  score: number;
+  weights: Record<string, number>;
+}
+
+export interface LocalDetail {
+  covered: number;
+  totalLocal: number;
+  perCity: number;
+  cityCov: number;
+  depthScore: number;
+  faqShare: number;
+  faqPages: number;
+  localPagesSampled: number;
+  score: number;
+}
 
 export interface Site {
   id: SiteId;
@@ -41,11 +66,14 @@ export interface Site {
     metaOk: number;
     faqPages: number;
     faqShare: number;
+    trustScore: number;
+    localFaqShare: number;
   };
   techDetail: Record<string, number>;
-  localDetail: { covered: number; totalLocal: number; perCity: number; cityCov: number; depth: number; score: number };
+  trustDetail: TrustDetail;
+  localDetail: LocalDetail;
+  contentDetail: { avgWords: number; depthScore: number; breadthScore: number };
   speedDetail: { lcp: number; fcp: number; tbt: number; kb: number; req: number; lcpS: number; tbtS: number; kbS: number; score: number; n: number };
-  citiesCovered: string[];
 }
 
 export interface OutlineSection {
@@ -59,13 +87,20 @@ export interface Faq {
   a: string;
 }
 
+export interface FixStep {
+  title: string;
+  detail: string;
+}
+
 export interface Opportunity {
   id: string;
+  kind: OppKind;
   title: string;
   shortTitle: string;
   cluster: string;
   priority: Priority;
   priorityOrder: number;
+  kindOrder: number;
   intent: string;
   targetKeyword: string;
   secondaryKeywords: string[];
@@ -93,6 +128,9 @@ export interface Opportunity {
   schema: string[];
   conversion: string;
   rolloutNote?: string;
+  fixScope: string;
+  steps: FixStep[];
+  acceptance: string[];
 }
 
 export interface PageCell {
@@ -123,8 +161,9 @@ export interface RoadmapItem {
   id: string;
   title: string;
   detail: string;
-  opportunityId: string;
+  opportunityId?: string;
   also?: string;
+  view?: ViewKey;
   owner: string;
   impact: string;
   effort: string;
@@ -138,6 +177,66 @@ export interface RoadmapPhase {
   items: RoadmapItem[];
 }
 
+export interface TechIssue {
+  type: string;
+  severity: 'high' | 'medium' | 'low' | 'enhancement';
+  label: string;
+}
+
+export interface TechnicalPage {
+  url: string;
+  path: string;
+  type: string;
+  status: number;
+  title: string;
+  titleLength: number;
+  metaDescriptionLength: number;
+  h1Count: number;
+  wordCount: number;
+  faqSchema: boolean;
+  schemas: string[];
+  inbound: number;
+  trust: { reviews: boolean; pricing: boolean; licensed: boolean; warranty: boolean; financing: boolean };
+  issues: TechIssue[];
+  enhancements: TechIssue[];
+}
+
+export interface TechnicalSummary {
+  crawled: number;
+  okPages: number;
+  sitemapUrls: number;
+  noindex: number;
+  canonicalOk: number;
+  h1Ok: number;
+  titlesOk: number;
+  titleLong: number;
+  titleShort: number;
+  metasOk: number;
+  metaLong: number;
+  metaShort: number;
+  dupTitles: number;
+  dupMetas: number;
+  brokenInternal: number;
+  orphans: string[];
+  weakLinks: { path: string; inbound: number }[];
+  cityHubs: number;
+  cityHubsFaq: number;
+  servicePages: number;
+  servicePagesFaq: number;
+  faqSchemaTotal: number;
+  jsonLdTotal: number;
+  trustPages: { reviews: number; pricing: number; licensed: number; warranty: number; financing: number };
+  cityWordsAvg: number;
+  cityWordsMin: number;
+  cityWordsMax: number;
+  lowWordService: { path: string; words: number }[];
+  serviceWordCounts: { path: string; words: number }[];
+  titleLongPages: string[];
+  metaLongPages: string[];
+  fixCount: number;
+  fixPages: number;
+}
+
 export interface Audit {
   meta: {
     client: string;
@@ -147,6 +246,8 @@ export interface Audit {
     auditDate: string;
     auditDateISO: string;
     pagesSampled: number;
+    fullSitePages: number;
+    pagesAnalysed: number;
     speedTests: number;
     weights: { key: PillarKey; label: string; weight: number; detail: string }[];
     labNote: string;
@@ -178,7 +279,8 @@ export interface Audit {
     weightMultiple: number;
     speedTests: number;
     pagesSampled: number;
-    modeled: { content: number; breadth: number; local: number; tech: number; speed: number; total: number; label: string; note: string };
+    pagesAnalysed: number;
+    modeled: { tech: number; content: number; local: number; trust: number; speed: number; total: number; label: string; note: string };
   };
   benchmark: { key: string; label: string; avgWords: number; values: Record<SiteId, { words: number; missing: boolean; combined: boolean }> }[];
   pageCompare: Record<string, PageTopic>;
@@ -197,6 +299,12 @@ export interface Audit {
   };
   opportunities: Opportunity[];
   autocomplete: Record<string, string[]>;
+  strategy: {
+    title: string;
+    subtitle: string;
+    legend: string;
+    columns: { tone: 'do' | 'selective' | 'dont'; label: string; items: string[] }[];
+  };
   roadmap: {
     summary: string;
     phases: RoadmapPhase[];
@@ -204,6 +312,7 @@ export interface Audit {
     measurement: string[];
     notConnected: string;
   };
+  technical: { summary: TechnicalSummary; pages: TechnicalPage[] };
   methodology: {
     weights: { key: PillarKey; label: string; weight: number; detail: string }[];
     howScoresWork: string;
@@ -211,4 +320,4 @@ export interface Audit {
   };
 }
 
-export type ViewKey = 'overview' | 'competitors' | 'pages' | 'gaps' | 'studio' | 'plan';
+export type ViewKey = 'overview' | 'search' | 'technical' | 'competitors' | 'pages' | 'gaps' | 'studio' | 'plan';

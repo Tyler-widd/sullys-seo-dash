@@ -64,9 +64,9 @@ export function Competitors({ onNavigate, onOpenBrief }: Props) {
     return rows;
   }, [cityQuery, topOnly, localCoverage.cities]);
 
-  const topCluster = clusterFootprint[0];
   const costCluster = clusterFootprint.find((c) => c.cluster === 'Cost & pricing');
   const guideCluster = clusterFootprint.find((c) => c.cluster === 'Blog & guides');
+  const troubleshootingCluster = clusterFootprint.find((c) => c.cluster === 'Troubleshooting & symptoms');
 
   return (
     <div className="view">
@@ -77,7 +77,8 @@ export function Competitors({ onNavigate, onOpenBrief }: Props) {
             Six sites, one market. <em>One clear opening.</em>
           </h1>
           <p>
-            Western sets the content pace. At Your Service Pros owns local scale. Sully's owns speed. Here's how all six compare — and exactly what to steal from each one.
+            Western leads on trust and local proof. At Your Service Pros owns local scale. Sully's owns speed. Here's what each one does well — and what to steal without copying their
+            page weight or near-duplicate city templates.
           </p>
         </div>
         <button type="button" className="btn btn-secondary" onClick={() => onNavigate('pages')}>
@@ -178,8 +179,8 @@ export function Competitors({ onNavigate, onOpenBrief }: Props) {
           <div className="radar-foot">
             <Sparkles />
             <span>
-              Sully's hugs the outer ring on <b>Speed</b> and holds its own on <b>Tech</b>. The collapse is on <b>Content</b> and <b>Breadth</b> — the two heaviest pillars, worth 50% of
-              the score.
+              Sully's hugs the outer ring on <b>Speed</b> and holds its own on <b>Tech</b>. The gap is <b>Content &amp; coverage</b> and <b>Trust visibility</b> — and trust is mostly a
+              template fix, not a content problem.
             </span>
           </div>
         </article>
@@ -206,8 +207,8 @@ export function Competitors({ onNavigate, onOpenBrief }: Props) {
               <span>Score · #{dd.rank}</span>
             </div>
             <div className="deep-stat">
-              <b>{dd.sitemapUrls ? fmt(dd.sitemapUrls) : 'Blocked'}</b>
-              <span>Sitemap URLs</span>
+              <b>{dd.trustDetail.score.toFixed(1)}</b>
+              <span>Trust visibility</span>
             </div>
             <div className="deep-stat">
               <b>{fmt(dd.stats.benchmarkWords)}</b>
@@ -260,10 +261,10 @@ export function Competitors({ onNavigate, onOpenBrief }: Props) {
         <div className="card-head">
           <div>
             <div className="card-title">
-              <Swords /> Content footprint by topic cluster
+              <Swords /> Competitor content footprint — context, not a target
             </div>
             <div className="card-sub">
-              Sitemap URLs that mention each topic — a directional look at how much content competitors have built around the questions Sully's could own.
+              Sitemap URLs that mention each topic. Useful for spotting genuine service gaps — not a number to match. More pages does not automatically mean more calls.
             </div>
           </div>
           <button type="button" className="text-link" onClick={() => onNavigate('gaps')}>
@@ -293,10 +294,11 @@ export function Competitors({ onNavigate, onOpenBrief }: Props) {
             ))}
           </div>
           <div className="footprint-notes">
-            <h4>They've built libraries around questions Sully's hasn't answered yet.</h4>
+            <h4>They've built big libraries. Sully's shouldn't try to match them.</h4>
             <p>
-              Sully's has 0–1 sitemap URLs in every cluster. The biggest gaps are <b>{topCluster?.cluster.toLowerCase()}</b> ({fmt(topCluster?.competitorTotal)} competitor URLs),{' '}
-              <b>cost &amp; pricing</b> ({fmt(costCluster?.competitorTotal)}) and <b>learning-center content</b> ({fmt(guideCluster?.competitorTotal)}).
+              Sully's has 0–1 sitemap URLs in every cluster. That's fine for most topics: Google has no preferred word count and discourages near-duplicate location pages. Use this as
+              a map of genuine service gaps (heat pumps, replacement, cost) — not a quota to fill with {fmt(guideCluster?.competitorTotal)} blog posts or{' '}
+              {fmt(troubleshootingCluster?.competitorTotal)} troubleshooting pages.
             </p>
             <div className="footprint-mini">
               <div>
@@ -320,7 +322,7 @@ export function Competitors({ onNavigate, onOpenBrief }: Props) {
               <Info />
               <span>
                 Counts are sitemap URLs matching cluster terms across the four accessible competitor sitemaps. Any Hour's child sitemaps returned 403; One Hour and AYSP include other
-                markets and adjacent trades. Directional only.
+                markets and adjacent trades. Directional context only — these counts are not part of the score.
               </span>
             </div>
           </div>
@@ -335,7 +337,8 @@ export function Competitors({ onNavigate, onOpenBrief }: Props) {
               <MapPin /> Local coverage, city by city
             </div>
             <div className="card-sub">
-              Sully's covers all 39 target cities, but with one page each. This is how many local pages each competitor has for the same cities — sorted by competitor pressure.
+              Sully's covers all 39 target cities with one clean hub each. Competitors have more local pages — but Google discourages near-duplicate location pages, so depth beyond two
+              pages per city earns no extra credit in the score. Sorted by competitor pressure.
             </div>
           </div>
           <div className="tabs-row">
@@ -443,7 +446,8 @@ export function Competitors({ onNavigate, onOpenBrief }: Props) {
           <span>
             Numbers are local pages found in each sitemap for that city (Sully's = city hubs; Western = /service-area/ pages; AYSP = /locations/ pages; Paradise = city-level AC/furnace
             pages; One Hour = local hubs and /areas-we-service/ pages). Any Hour counts come from its public service-area directory because its sitemap children returned 403. National
-            competitors' pages outside Sully's 39 cities are excluded.
+            competitors' pages outside Sully's 39 cities are excluded. More local pages is not automatically better — add proof and FAQs to existing hubs before creating new
+            near-duplicate pages.
           </span>
         </div>
       </section>

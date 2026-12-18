@@ -43,6 +43,7 @@ const SIGNAL_MAP: Record<string, string[]> = {
   'furnace-installation': ['furnace replacement utah', 'furnace replacement cost utah'],
   'indoor-air-quality': ['duct cleaning utah', 'air purifier utah'],
   'city-service-pages': ['ac repair lehi', 'furnace repair provo'],
+  'local-proof': ['ac repair lehi', 'furnace repair provo'],
   'ac-cost-guide': ['ac replacement cost', 'ac replacement utah'],
   'furnace-cost-guide': ['furnace replacement cost utah', 'furnace repair utah'],
   'repair-vs-replace': ['repair or replace furnace'],
@@ -83,7 +84,8 @@ function defaultsFor(opp: Opportunity): StudioEntry {
 }
 
 export function ContentStudio({ selectedId, onSelect, showToast }: Props) {
-  const { opportunities, autocomplete } = audit;
+  const { autocomplete } = audit;
+  const opportunities = audit.opportunities.filter((o) => o.kind !== 'fix');
   const opp = opportunities.find((o) => o.id === selectedId) ?? opportunities[0];
   const [store, setStore] = useLocalStorage<Record<string, StudioEntry>>('sullys-seo-studio-v1', {});
   const [tab, setTab] = useState<StudioTab>('brief');
@@ -129,16 +131,17 @@ export function ContentStudio({ selectedId, onSelect, showToast }: Props) {
     <div className="view">
       <div className="page-head">
         <div>
-          <span className="eyebrow">Content Studio · Clodix-style workflow</span>
+          <span className="eyebrow">Content Studio · selective briefs only</span>
           <h1>
-            From gap to <em>publish-ready brief.</em>
+            Publish selectively. <em>Answer faster.</em>
           </h1>
           <p>
-            Pick a brief, tune the SEO fields, then copy the starter draft or send the AI prompt to your writing tool of choice. Status and edits save in this browser.
+            These {opportunities.length} briefs exist only where a real service or query gap does. Tune the SEO fields, start from the brief, then use the starter draft or AI prompt.
+            Target 700–1,000 focused words for service pages — never pad to a word count.
           </p>
         </div>
         <button type="button" className="btn btn-secondary" onClick={() => onSelect('heat-pump')}>
-          <Sparkles /> Jump to top P0 brief
+          <Sparkles /> Jump to top P0 page brief
         </button>
       </div>
 
@@ -146,7 +149,7 @@ export function ContentStudio({ selectedId, onSelect, showToast }: Props) {
         {/* Brief library */}
         <aside className="card studio-list" aria-label="Brief library">
           <div className="studio-list-head">
-            <b>Brief library</b>
+            <b>Selective briefs</b>
             <span>{opportunities.length} briefs</span>
           </div>
           <div className="studio-mobile-select-wrap">
@@ -196,7 +199,8 @@ export function ContentStudio({ selectedId, onSelect, showToast }: Props) {
         <section className="card studio-work">
           <div className="studio-head">
             <div className="studio-head-top">
-              <span className={`pill pill-${opp.priority.toLowerCase()}`}>{opp.priority === 'P0' ? 'P0 · Do now' : opp.priority === 'P1' ? 'P1 · Next' : 'P2 · Later'}</span>
+              <span className={`pill pill-${opp.priority.toLowerCase()}`}>{opp.priority === 'P0' ? 'P0 · Do now' : opp.priority === 'P1' ? 'P1 · Next' : 'P2 · Selective'}</span>
+              <span className={`pill ${opp.kind === 'page' ? 'pill-orange' : opp.kind === 'guide' ? 'pill-outline' : 'pill-navy'}`}>{opp.kind === 'page' ? 'New page' : opp.kind === 'guide' ? 'Guide' : 'Hub upgrade'}</span>
               <span className="pill pill-outline">{opp.cluster}</span>
               <span className="pill">
                 <Clock /> {opp.timeframe}
@@ -331,7 +335,7 @@ export function ContentStudio({ selectedId, onSelect, showToast }: Props) {
                 <div>
                   <div className="side-card orange">
                     <h4>
-                      <ShieldCheck /> Why this wins
+                      <ShieldCheck /> Why this page earns its place
                     </h4>
                     <p>{opp.evidence}</p>
                     <ul style={{ marginTop: 10 }}>
@@ -497,8 +501,8 @@ export function ContentStudio({ selectedId, onSelect, showToast }: Props) {
       <div className="note" style={{ marginTop: 16 }}>
         <Info />
         <span>
-          <b>Saved locally:</b> brief status and your edited title, meta and slug persist in this browser via localStorage. The starter draft and AI prompt always regenerate from the
-          fields above.
+          <b>Saved locally:</b> brief status and your edited title, meta and slug persist in this browser via localStorage. Always confirm prices, rebates, reviews and technical
+          claims with Chris before publishing. Two template fixes (trust proof and title/meta cleanup) live in the Technical Audit — they are not content briefs.
         </span>
       </div>
     </div>

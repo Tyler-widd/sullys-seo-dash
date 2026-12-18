@@ -4,16 +4,16 @@ import { audit, fmt } from '../data';
 import type { PageCell, SiteId } from '../types';
 import { SiteLogo } from '../components/ui';
 
-const TOPIC_TO_BRIEF: Record<string, string> = {
+const TOPIC_TO_BRIEF: Record<string, string | null> = {
   ac_repair: 'repair-vs-replace',
-  furnace_repair: 'furnace-cost-guide',
+  furnace_repair: 'repair-vs-replace',
   ac_install: 'ac-installation',
   furnace_install: 'furnace-installation',
-  maintenance: 'maintenance-plan',
+  maintenance: null,
   heat_pump: 'heat-pump',
   air_quality: 'indoor-air-quality',
-  emergency: 'emergency-upgrade',
-  local_lehi: 'city-service-pages',
+  emergency: null,
+  local_lehi: 'local-proof',
 };
 
 const stripProtocol = (url: string) => url.replace(/^https?:\/\/(www\.)?/, '');
@@ -38,8 +38,8 @@ export function PageCompare({ onOpenBrief }: { onOpenBrief: (id: string) => void
             Same topic. <em>Very different pages.</em>
           </h1>
           <p>
-            Pick a topic and compare the page each site actually uses to compete for it. Words are measured from the live page; schema, FAQs, H1s, titles and meta lengths come from the
-            same crawl.
+            Pick a topic and compare the page each site actually uses to compete for it. Word counts show how much is answered on the page — not a ranking factor. Google has no
+            preferred word count; the goal is the clearest answer to the homeowner's question.
           </p>
         </div>
       </div>
@@ -91,7 +91,7 @@ export function PageCompare({ onOpenBrief }: { onOpenBrief: (id: string) => void
                   <h4>No dedicated page</h4>
                   <p>{cell.note}</p>
                   {s.isClient && TOPIC_TO_BRIEF[active] ? (
-                    <button type="button" className="btn btn-primary btn-sm" onClick={() => onOpenBrief(TOPIC_TO_BRIEF[active])}>
+                    <button type="button" className="btn btn-primary btn-sm" onClick={() => onOpenBrief(TOPIC_TO_BRIEF[active] as string)}>
                       Open the content brief <ArrowUpRight />
                     </button>
                   ) : (
@@ -187,13 +187,19 @@ export function PageCompare({ onOpenBrief }: { onOpenBrief: (id: string) => void
         <div style={{ display: 'flex', gap: 8, alignItems: 'flex-start', maxWidth: 860 }}>
           <Info size={15} style={{ flex: '0 0 auto', marginTop: 2, color: 'var(--ink-3)' }} />
           <span>
-            <b>How to read this:</b> words = main-content word count from the live page. FAQ = FAQPage schema in the page's JSON-LD. H1 = number of H1 tags. Title and Meta = character
-            counts — green sits in the recommended range (title 20–60, meta 70–160). Bar is scaled to the longest page in the selected topic.
+            <b>How to read this:</b> words = main-content word count from the live page (a scope proxy, not a ranking factor). FAQ = FAQPage schema in the page's JSON-LD. H1 = number of H1
+            tags. Title and Meta = character counts — green sits in the recommended range (title 20–60, meta 70–160). Bar is scaled to the longest page in the selected topic.
           </span>
         </div>
-        <button type="button" className="btn btn-secondary btn-sm" onClick={() => onOpenBrief(TOPIC_TO_BRIEF[active])}>
-          <Target /> Open related brief: {audit.opportunities.find((o) => o.id === TOPIC_TO_BRIEF[active])?.shortTitle}
-        </button>
+        {TOPIC_TO_BRIEF[active] ? (
+          <button type="button" className="btn btn-secondary btn-sm" onClick={() => onOpenBrief(TOPIC_TO_BRIEF[active] as string)}>
+            <Target /> Open related brief: {audit.opportunities.find((o) => o.id === TOPIC_TO_BRIEF[active])?.shortTitle}
+          </button>
+        ) : (
+          <span className="pill pill-teal">
+            <Info size={12} /> No new page needed here — fix the existing page first
+          </span>
+        )}
       </div>
     </div>
   );

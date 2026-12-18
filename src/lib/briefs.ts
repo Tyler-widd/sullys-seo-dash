@@ -7,8 +7,8 @@ export interface EditableFields {
 }
 
 const BRAND_FACTS = [
-  "Sully's Heating and Air is a family-owned, owner-operated HVAC company based in Eagle Mountain, Utah.",
-  "Founder Chris Sullivan has 20+ years of residential HVAC experience and teaches HVACR at MTECH.",
+  "Sully's Heating and Air is a family-owned, owner-operated, licensed and insured HVAC company based in Eagle Mountain, Utah.",
+  "Founder Chris Sullivan has 20+ years of residential HVAC experience, teaches HVACR at MTECH, and the company offers a work warranty.",
   "Sully's serves Utah County and Salt Lake County, including Eagle Mountain, Lehi, Saratoga Springs, American Fork, Orem, Provo, Sandy, Draper and South Jordan.",
   "Positioning: repair-first diagnostics. Diagnose the system first; recommend repair when repair is safe and practical; replacement only when it makes sense.",
   "Promise: a clear explanation and price before work starts. Same-day and after-hours help when schedule, parts, location and safety conditions allow.",
@@ -56,7 +56,7 @@ export function buildDraftMarkdown(opp: Opportunity, fields: EditableFields): st
   lines.push(`**Conversion:** ${opp.conversion}`);
   lines.push('');
   lines.push('---');
-  lines.push('Built as a starter draft for Sullys Heating and Air. Confirm prices, offers, reviews and technical claims with Chris before publishing.');
+  lines.push('Built as a selective starter draft for Sullys Heating and Air. Confirm prices, offers, reviews and technical claims with Chris before publishing. Keep it useful: do not pad.');
   return lines.join('\n');
 }
 
@@ -70,7 +70,7 @@ export function buildAiPrompt(opp: Opportunity, fields: EditableFields): string 
   const faqs = opp.faqs.map((f) => `- Q: ${f.q}\n  A direction: ${f.a}`).join('\n');
   const links = opp.internalLinks.map((l) => `- ${l.label} → ${l.to}`).join('\n');
 
-  return `You are writing a local SEO page for Sully's Heating and Air, a family-owned HVAC company in Eagle Mountain, Utah. Write in plain English for Utah homeowners: calm, specific, honest, neighborly, never salesy or fear-based.
+  return `You are writing one selective, genuinely useful page for Sully's Heating and Air, a family-owned HVAC company in Eagle Mountain, Utah. Write in plain English for Utah homeowners: calm, specific, honest, neighborly, never salesy or fear-based. This is NOT a mass AI article — answer the homeowner's real question and stop.
 
 BRAND FACTS (use only these; do not invent facts)
 ${BRAND_FACTS.map((f) => `- ${f}`).join('\n')}
@@ -105,11 +105,13 @@ SCHEMA TO RECOMMEND
 ${opp.schema.join(', ')}
 
 HARD RULES
+- Lead with the primary answer in the first 100 words. A homeowner should know within seconds whether Sully's can help, how to contact you and what happens next.
+- Do NOT pad to hit the word target. Google has no preferred word count. Cut any paragraph that does not help a homeowner decide or act. Service pages should usually land at 700–1,000 focused words; guides at 900–1,200.
 - Do NOT invent prices, offers, review quotes, license numbers, years in business, rebate amounts or guarantees. Where a real number is required, write [CONFIRM WITH CHRIS: ...].
 - Do not claim same-day or after-hours availability is guaranteed. Say it depends on schedule, parts, location and safety conditions.
 - Do not give unsafe DIY gas, refrigerant or electrical instructions. For gas smells, tell readers to leave and call 911 or the gas utility.
-- Use H2s from the outline, short paragraphs, descriptive bullets and at least one comparison table where useful.
-- Mention Utah County / Salt Lake County and the target city naturally; never keyword-stuff.
+- Use H2s from the outline, short paragraphs and descriptive bullets. Include a small "why choose Sullys" proof moment (licensed & insured, 20+ years, MTECH instructor, work warranty, reviews) — one compact block, not repetitive selling.
+- Mention Utah County / Salt Lake County and the target city naturally; never keyword-stuff or add near-duplicate city sections.
 - End with a clear call to action: call or text (801) 599-9007.
 
 ${opp.rolloutNote ? `SCALE NOTE\n${opp.rolloutNote}\n\n` : ''}OUTPUT FORMAT

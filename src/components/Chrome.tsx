@@ -1,8 +1,10 @@
 import {
   LayoutDashboard,
+  Search,
+  Wrench,
   Trophy,
   Files,
-  Lightbulb,
+  Target,
   PenLine,
   ListChecks,
   Share2,
@@ -16,18 +18,22 @@ import type { SiteId, ViewKey } from '../types';
 
 export const NAV_ITEMS: { key: ViewKey; label: string; icon: typeof LayoutDashboard; count?: string }[] = [
   { key: 'overview', label: 'Overview', icon: LayoutDashboard },
+  { key: 'search', label: 'Search Console', icon: Search },
+  { key: 'technical', label: 'Technical Audit', icon: Wrench },
   { key: 'competitors', label: 'Competitors', icon: Trophy },
   { key: 'pages', label: 'Page Compare', icon: Files },
-  { key: 'gaps', label: 'Content Gaps', icon: Lightbulb, count: String(audit.opportunities.length) },
+  { key: 'gaps', label: 'Priority Fixes', icon: Target, count: String(audit.opportunities.length) },
   { key: 'studio', label: 'Content Studio', icon: PenLine },
-  { key: 'plan', label: 'Action Plan', icon: ListChecks, count: '16' },
+  { key: 'plan', label: 'Action Plan', icon: ListChecks, count: String(audit.roadmap.phases.reduce((n, p) => n + p.items.length, 0)) },
 ];
 
 export const VIEW_LABELS: Record<ViewKey, string> = {
   overview: 'Overview',
+  search: 'Search Console',
+  technical: 'Technical Audit',
   competitors: 'Competitor Benchmark',
   pages: 'Page Comparison',
-  gaps: 'Content Gaps',
+  gaps: 'Priority Fixes',
   studio: 'Content Studio',
   plan: 'Action Plan',
 };
@@ -51,7 +57,7 @@ export function Sidebar({ view, onNavigate }: { view: ViewKey; onNavigate: (v: V
         </span>
         <span className="brand-text">
           <b>Sully's SEO Dash</b>
-          <span>Local search command center</span>
+          <span>Search intelligence center</span>
         </span>
       </a>
 
@@ -75,11 +81,11 @@ export function Sidebar({ view, onNavigate }: { view: ViewKey; onNavigate: (v: V
       <div className="side-promo">
         <div className="eyebrow">Modeled with plan</div>
         <div className="side-promo-num">
-          <span className="from">{Math.round(audit.overview.clientScore)}</span>
+          <span className="from">{audit.overview.clientScore.toFixed(1)}</span>
           <span className="arrow">→</span>
           <span className="to">{modeled.total.toFixed(1)}</span>
         </div>
-        <p>On-page benchmark score if all {totalMoves} moves in the 90-day plan ship.</p>
+        <p>Search-readiness score if all {totalMoves} moves in the 90-day plan ship.</p>
         <div className="side-promo-bar">
           <span style={{ width: `${Math.round((audit.overview.clientScore / modeled.total) * 100)}%` }} />
         </div>
@@ -112,7 +118,7 @@ export function MobileChrome({ view, onNavigate, onShare }: { view: ViewKey; onN
           </span>
           <span>
             <b>Sully's SEO Dash</b>
-            <span>Local search command center</span>
+            <span>Search intelligence center</span>
           </span>
         </a>
         <div className="mobile-head-actions">
@@ -164,11 +170,11 @@ export function PageFooter({ onNavigate }: { onNavigate: (v: ViewKey) => void })
   return (
     <footer className="page-footer">
       <div>
-        <b>Sully's SEO Dash</b> · Live benchmark of {audit.meta.domain} against five Utah HVAC competitors · {audit.meta.auditDate}
+        <b>Sully's SEO Dash</b> · Search intelligence for {audit.meta.domain} vs five Utah HVAC competitors · {audit.meta.auditDate}
       </div>
       <div style={{ display: 'flex', flexWrap: 'wrap', gap: '6px 14px', alignItems: 'center' }}>
         <span>
-          {audit.meta.pagesSampled} pages · {audit.meta.speedTests} mobile lab tests · 39 cities · 25+ autocomplete seeds
+          {audit.meta.pagesAnalysed} pages analysed (57 full-site + {audit.meta.pagesSampled} benchmark) · {audit.meta.speedTests} mobile lab tests · 39 cities
         </span>
         <button type="button" className="text-link navy" onClick={() => onNavigate('competitors')}>
           <CheckCircle2 size={13} /> Scoring methodology

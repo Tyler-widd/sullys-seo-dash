@@ -6,12 +6,19 @@ export const audit = raw as unknown as Audit;
 export const asset = (path: string) => `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
 
 export const PILLARS: { key: PillarKey; label: string; short: string; weight: number }[] = [
-  { key: 'content', label: 'Content depth', short: 'Content', weight: 30 },
-  { key: 'breadth', label: 'Topic breadth', short: 'Breadth', weight: 20 },
-  { key: 'local', label: 'Local coverage', short: 'Local', weight: 20 },
-  { key: 'tech', label: 'On-page & tech', short: 'Tech', weight: 20 },
-  { key: 'speed', label: 'Speed & UX', short: 'Speed', weight: 10 },
+  { key: 'tech', label: 'Technical', short: 'Tech', weight: 25 },
+  { key: 'content', label: 'Content & coverage', short: 'Content', weight: 20 },
+  { key: 'local', label: 'Local relevance', short: 'Local', weight: 20 },
+  { key: 'trust', label: 'Trust visibility', short: 'Trust', weight: 20 },
+  { key: 'speed', label: 'Speed & UX', short: 'Speed', weight: 15 },
 ];
+
+export const KIND_LABELS: Record<string, string> = {
+  fix: 'Fix',
+  page: 'Page',
+  guide: 'Guide',
+  upgrade: 'Upgrade',
+};
 
 export const SITE_COLORS: Record<SiteId, string> = {
   sullys: '#e7762d',
