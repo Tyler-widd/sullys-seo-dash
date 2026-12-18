@@ -270,7 +270,7 @@ export function Overview({ onNavigate, onOpenBrief }: Props) {
           </p>
           <div className="story-nums">
             <span className="story-num">27.9 / 100 content</span>
-            <span className="story-num">3 of 10 page types</span>
+            <span className="story-num">3 dedicated + 2 combined</span>
             <span className="story-num">~190 words per city hub</span>
             <span className="story-num">0 guides</span>
           </div>
